@@ -1,40 +1,70 @@
-# MY PROFILE: NATHAN WARUTERE
-<img src="https://github.com/Nathan-Warutere/Nathan-Warutere/assets/140618140/a3773b3d-4c8a-4c3d-956f-2398447fbdcb.png" alt="profile photo IMG_20230104_135457_493~2" width="200" />
+Nathan Warutere Gichohi
 
----
-## INTRODUCTION
-# Hi there, I'm Nathan Warutere Gichohi 👋
+Bioinformatics Scientist | Clinical Data Analyst
+BSc Microbiology (University of Eldoret) • Genomic Surveillance • Clinical & Healthcare Analytics
 
-A Computational Biologist and Lead Research Scientist with an undergraduate background in Microbiology (BSc, University of Eldoret) and two years of intensive post-baccalaureate experience engineering reproducible data architectures for pathogen genomic surveillance.
+I am a Bioinformatics Scientist and Clinical Data Analyst with two years of post-baccalaureate research experience building reproducible genomic pipelines and analyzing complex clinical datasets. I specialize in transforming raw sequencing reads and messy electronic health records into validated, decision-ready insights using Python, SQL, R, and workflow managers.
 
-## 🔬 What I Do
-* **Genomic Surveillance:** Spearheading a 10-year longitudinal genomic study on 88 clinical *Streptococcus pyogenes* isolates at the Walter Reed Army Institute of Research–Africa (WRAIR-A) and the Kenya Medical Research Institute (KEMRI).
-* **Clinical Trials Data:** Managing environmental genomic processing and metadata pipelines across a 36-healthcare facility clinical network to evaluate maternal-neonatal infection control.
-* **Translational Goals:** Harnessing structural biology and immunoinformatics to transform raw sequences into actionable targets for multi-epitope vaccine design.
+🧬 Clinical & Genomic Research Highlights
 
-## 🛠️ Bioinformatics & Technical Stack
-* **Languages & OS:** Linux/Unix CLI, Bash/Shell Scripting, R (Bioconductor / Tidyverse), Base SQL Queries
-* **Pipelines & Automation:** Nextflow, Snakemake, Docker, Git/GitHub Version Control
-* **Genomic QC & Preprocessing:** FastQC, MultiQC, BBTools (BBDuk, Dedupe, Filterbytile)
-* **Taxonomic Profiling & Assembly:** Kraken2, Bracken, SRST2, *emm* target typing focus
-* **Sequencing Platforms:** Illumina Short-Read (NextSeq 1000) & Oxford Nanopore Technology (ONT) Long-Read
+• Pathogen Genomic Surveillance: Leading a multi-year genomic surveillance study of Streptococcus pyogenes clinical isolates across major medical research institutions in Kenya.
+• Multi-Site Clinical Trial Data: Managing environmental sequencing workflows and longitudinal metadata across a 36-facility maternal-neonatal healthcare network.
+• Immunoinformatics & Vaccine Discovery: Applying structural modeling and sequence analysis to screen antigens for multi-epitope vaccine design.
 
-## 📁 Active Projects
-* Automated pipelines for raw-read filtering, artifact trimming, and pre-assembly pathogen genotypic screening.
-* Structural metadata models evaluating public health "immunity debt" and bacterial tissue-tropism anomalies.
+🛠️ Technical Stack
 
----
-📬 **Connect with me:** nathan*******@gmail.com
 
-  - Fast aid 
-  - Prompt engineering
+Programming, Databases & Data Science
 
-### 📫 How to reach me ...
-- _**Contact me**_
-- [Tel no:078*****64](http://www.google.com)
----
- *🚀: Thanks for visiting my profile!*
-<!---
-Nathan-Warutere/Nathan-Warutere is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
+
+
+
+
+
+
+Visualization & Interactive Reporting
+
+
+
+
+
+Bioinformatics & Workflow Engineering
+
+
+
+
+
+
+📂 Featured Portfolio Repositories
+
+
+Clinical Analytics, Public Health & Machine Learning
+
+• pandas-clinical-analytics — End-to-end clinical data engineering on 101,766 hospital encounters featuring stacked lookup parsing, memory optimization, ICD-9 diagnosis coding, and leakage-safe patient-history features.
+• covid-data-viz — Multi-tier public health surveillance visualization pipeline with static Matplotlib figures, interactive Plotly HTML exports, and an AppTest-verified Streamlit dashboard.
+• breast_cancer_diagnosis_ml — Supervised classification pipeline in Python evaluating clinical tumor features for diagnostic modeling.
+
+Data Engineering, SQL & Operational Analytics
+
+• ecommerce_sql_fundamentals — Relational SQL analysis using multi-table JOINs, GROUP BY aggregations, HAVING filters, and CTEs on a self-contained SQLite database.
+• nyc_restaurant_inpections_cleaning — Automated Pandas cleaning workflow standardizing mixed date formats, deduplicating records, and resolving missing values.
+• retail_sales_data_visualization — Statistical distribution and trend exploration across six chart types using Matplotlib and Seaborn.
+• retail_sales_analysis_pandas_pipeline — Customer segmentation and revenue aggregation pipeline built in Python and Pandas.
+
+🎓 Verified Credentials — Kaggle Learn
+
+All 7 certificates below are verified on my Kaggle Profile:
+
+
+
+
+
+
+
+📫 Contact & Availability
+
+• Target Roles: Bioinformatics Scientist • Clinical Data Analyst • Healthcare Data Engineer
+• Kaggle: https://www.kaggle.com/nathangichohi
+• GitHub: https://github.com/Nathan-Warutere
+• Email: nathan*******@gmail.com (replace with your full email address)
