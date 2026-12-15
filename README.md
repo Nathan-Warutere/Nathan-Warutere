@@ -76,4 +76,4 @@ All 7 certificates below are verified on my [Kaggle Profile](https://kaggle.com)
 * **Target Roles:** Bioinformatics Scientist • Clinical Data Analyst • Healthcare Data Engineer
 * **Kaggle:** [https://kaggle.com](https://kaggle.com)
 * **GitHub:** [github.com/Nathan-Warutere](https://github.com/Nathan-Warutere)
-* **Email:** nathan*******@gmail.com *(replace with your full email address)*
+* **Email:** nathan*******@gmail.com
