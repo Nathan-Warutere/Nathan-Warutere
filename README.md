@@ -62,13 +62,15 @@ I am a **Bioinformatics Scientist and Clinical Data Analyst** with two years of 
 
 All 7 certificates below are verified on my [Kaggle Profile](https://www.kaggle.com/nathangichohi):
 
-[![Kaggle Data Visualization](https://img.shields.io/badge/Kaggle_Data_Visualization-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
-[![Kaggle Intro to ML](https://img.shields.io/badge/Kaggle_Intro_to_ML-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
-[![Kaggle Advanced SQL](https://img.shields.io/badge/Kaggle_Advanced_SQL-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
-[![Kaggle Intro to SQL](https://img.shields.io/badge/Kaggle_Intro_to_SQL-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
-[![Kaggle Data Cleaning](https://img.shields.io/badge/Kaggle_Data_Cleaning-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
-[![Kaggle Pandas](https://img.shields.io/badge/Kaggle_Pandas-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
-[![Kaggle Python](https://img.shields.io/badge/Kaggle_Python-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
+[![Kaggle Data Visualization](https://img.shields.io/badge/Kaggle_Data_Visualization-20BEFF?style=flat-square&logo=kaggle&logoColor=white)]([https://kaggle.com](https://www.kaggle.com/learn/certification/nathangichohi/data-visualization))
+[![Kaggle Intro to ML](https://img.shields.io/badge/Kaggle_Intro_to_ML-20BEFF?style=flat-square&logo=kaggle&logoColor=white)]([https://kaggle.com](https://www.kaggle.com/learn/certification/nathangichohi/intro-to-machine-learning))
+[![Kaggle Advanced SQL](https://img.shields.io/badge/Kaggle_Advanced_SQL-20BEFF?style=flat-square&logo=kaggle&logoColor=white)]([https://kaggle.com](https://www.kaggle.com/learn/certification/nathangichohi/advanced-sql))
+[![Kaggle Intro to SQL](https://img.shields.io/badge/Kaggle_Intro_to_SQL-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/learn/certification/nathangichohi/intro-to-sql)
+[![Kaggle Data Cleaning](https://img.shields.io/badge/Kaggle_Data_Cleaning-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/learn/certification/nathangichohi/data-cleaning)
+[![Kaggle Pandas](https://img.shields.io/badge/Kaggle_Pandas-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/learn/certification/nathangichohi/pandas)
+[![Kaggle Python](https://img.shields.io/badge/Kaggle_Python-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/learn/certification/nathangichohi/python)
+
+
 
 ---
 
