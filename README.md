@@ -60,7 +60,7 @@ I am a **Bioinformatics Scientist and Clinical Data Analyst** with two years of 
 
 ### 🎓 Verified Credentials — Kaggle Learn
 
-All 7 certificates below are verified on my [Kaggle Profile](https://www.kaggle.com/learn):
+All 7 certificates below are verified on my [Kaggle Profile](https://www.kaggle.com/nathangichohi):
 
 [![Kaggle Data Visualization](https://img.shields.io/badge/Kaggle_Data_Visualization-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
 [![Kaggle Intro to ML](https://img.shields.io/badge/Kaggle_Intro_to_ML-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com)
@@ -74,6 +74,6 @@ All 7 certificates below are verified on my [Kaggle Profile](https://www.kaggle.
 
 ### 📫 Contact & Availability
 * **Target Roles:** Bioinformatics Scientist • Clinical Data Analyst • Healthcare Data Engineer
-* **Kaggle:** [https://kaggle.com](https://kaggle.com)
+* **Kaggle:** [https://kaggle.com](https://www.kaggle.com/nathangichohi)
 * **GitHub:** [github.com/Nathan-Warutere](https://github.com/Nathan-Warutere)
 * **Email:** nathan*******@gmail.com
